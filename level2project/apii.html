@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+<body>
+<!-- <style>
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+}
+</style>
+</head>
+<body>
+
+<h2>Cell that spans two columns</h2>
+<p>To make a cell span more than one column, use the colspan attribute.</p>
+
+<table style="width:100%">
+  <tr>
+    <th colspan="2">Name</th>
+    <th>Age</th>
+  </tr>
+  <tr>
+    <td>Jill</td>
+    <td>Smith</td>
+    <td>43</td> -->
+   <!-- </tr>
+   <tr>
+    <td>Eve</td>
+    <td>Jackson</td>
+    <td>57</td>
+  </tr> -->
+
+    <!-- <h1>HTML</h1>
+    <script>
+      <div id="result"></div>
+      const x = document.getElementByid("result")
+if (typeof(Storage) !== "undefined") {
+  localStorage.setItem("lastname", "Smith");
+  
+} else {
+  x.innerHTML = "Sorry, no Web storage support....";
+}
+<!--</script>  --> 
+<script>
+  <script>
+function clickCountersession() {
+  const x = document.getElementById("result");
+  if (typeof(Storage) !== "undefined") {
+    if (sessionStorage.clickcount) {
+      sessionStorage.clickcount = Number(sessionStorage.clickcount)+1;
+    } else {
+      sessionStorage.clickcount = 1;
+    }
+    x.innerHTML = "You have clicked the button " + sessionStorage.clickcount + " time(s) in this session!";
+  } else {
+    x.innerHTML = "Sorry, no Web storage support!";
+  }
+}
+</script>
+
+<h1>sessionStorage</h1>
+
+<button onclick="clickCountersession()" type="button">Click me!</button>
+<p id="result"></p>
+<p>Click the button to see the counter increase.</p>
+<p>Close the browser tab (or window), and try again, and the counter is reset.</p>
+
+<div id="result"></div>
+<div id="check"></div>
+
+
+<script>
+const x = document.getElementById("result");
+const y = document.getElementById("check");
+if (typeof(Storage) !== "undefined") {
+  localStorage.setItem("firstname", "Smith");
+  localStorage.setItem("bgcolor", "yellow");
+  localStorage.setItem("lastname", "adam");
+  localStorage.setItem("bgcolor", "green");
+  x.innerHTML = localStorage.getItem("firstname");
+  x.style.backgroundColor = localStorage.getItem("bgcolor");
+  x.innerHTML = localStorage.getItem("lastname");
+  x.style.backgroundColor = localStorage.getItem("bgcolor");
+} else {
+  x.innerHTML = "Sorry, no Web storage support!";
+}
+</script>
+
+
+<script>
+function clickCounter() {
+  const z = document.getElementById("result");
+  if (typeof(Storage) !== "undefined") {
+    if (localStorage.clickcount) {
+      localStorage.clickcount = Number(localStorage.clickcount)+1;
+    } else {
+      localStorage.clickcount = 1;
+    }
+    x.innerHTML = "You have clicked the button " + localStorage.clickcount + " time(s)!";
+  } else {
+    x.innerHTML = "Sorry, no Web storage support!";
+  }
+}
+</script>
+<h1>localStorage</h1>
+
+<button onclick="clickCounter()" type="button">Click me!</button>
+<p id="result"></p>
+<p>Click the button to see the counter increase.</p>
+<p>Close the browser tab (or window), and try again, and the counter will continue to count.</p>
+
+</body>
+</html>
+
+
+  </body>
+</html>

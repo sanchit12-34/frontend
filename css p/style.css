@@ -1,0 +1,27 @@
+/* Header Styling */
+.navbar {
+  background-color: #333; /* dark background */
+  color: white;           /* white text */
+  padding: 20px;
+  position: sticky;       /* makes it stick */
+  top: 0;                 /* stick to top of viewport */
+  z-index: 1000;          /* stays on top of sections */
+}
+
+/* Links inside header */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+/* Sections Styling */
+section {
+  padding: 100px 20px;    /* spacing inside section */
+  background-color: #f4f4f4;
+  border-bottom: 1px solid #ccc;
+}
+
+/* Alternate section colors for clarity */
+.services { background-color: #e0e0e0; }
+.contact { background-color: #d0d0d0; }

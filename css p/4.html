@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Semantic HTML Example with CSS</title>
+  <style>
+    /* General Page Styles */
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f5f5;
+    }
+
+    a {
+      text-decoration: none;
+      color: #732525;
+    }
+
+    a:hover {
+      color: #007BFF;
+    }
+
+    /* Header Styles */
+    header {
+      background-color: #871010;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    /* Main Content Styles */
+    main {
+      display: flex;
+      gap: 20px;
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    article {
+      flex: 3;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(84, 27, 182, 0.1);
+    }
+
+    aside {
+      flex: 1;
+      background-color: #e3e3e3;
+      padding: 20px;
+      border-radius: 8px;
+      height: fit-content;
+    }
+
+    /* Footer Styles */
+    footer {
+      background-color: #e61d1d;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 20px;
+    }
+
+    /* Optional: Responsive layout */
+    @media (max-width: 768px) {
+      main {
+        flex-direction: column;
+      }
+      nav a {
+        display: block;
+        margin: 5px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Website</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <h2>My First Article</h2>
+      <p>This is a blog post about semantic HTML. Using semantic tags makes your code more readable, accessible, and SEO-friendly.</p>
+      <p>Semantic HTML tags include <code>&lt;header&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;main&gt;</code>, <code>&lt;article&gt;</code>, <code>&lt;aside&gt;</code>, and <code>&lt;footer&gt;</code>.</p>
+    </article>
+
+    <aside>
+      <h3>Related Links</h3>
+      <ul>
+        <li><a href="#">HTML Tutorial</a></li>
+        <li><a href="#">CSS Guide</a></li>
+        <li><a href="#">Web Development Tips</a></li>
+      </ul>
+    </aside>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 My Website</p>
+  </footer>
+</body>
+</html>
